@@ -1,0 +1,12 @@
+/* src/container/AppLayout.css */
+
+.app-layout {
+  display: flex;
+}
+
+.app-content {
+  flex-grow: 1; /* Allows the main content to take up the remaining space */
+  padding: 2rem;
+  background-color: var(--color-background); /* A light background for the content area */
+  min-height: 100vh;
+}

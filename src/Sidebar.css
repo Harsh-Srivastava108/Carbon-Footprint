@@ -1,0 +1,13 @@
+
+.sidebar-link {
+  text-decoration: none;
+  color:inherit;
+}
+
+.active-link .MuiListItem-root {
+  background-color: #424242;
+}
+
+.active-link .MuiListItemText-primary {
+  font-weight: 700 !important; 
+}

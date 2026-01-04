@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+:root {
+  /* Light Mode (Default) */
+ --color-background: #f4f6f8;
+  --color-text: #1E1E1E;
+  --color-card-bg: #ffffff;
+  --color-header: #333;
+  --color-input-bg: #ffffff;
+}
+
+body.dark-mode {
+   --color-background: #121212; /* Make the page background dark */
+  --color-text: #EAEAEA;
+  --color-card-bg: #1E1E1E;
+  --color-header: #ffffff;
+  --color-input-bg: #333333; 
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+.dashboard-card {
+  background-color: var(--color-card-bg);
+ 
+}
+
+.dashboard-header h1 {
+  color: var(--color-header);
+}
